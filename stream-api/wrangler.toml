@@ -1,0 +1,6 @@
+name = "stream-api"
+main = "worker.js"
+compatibility_date = "2024-04-23"
+
+[env.production]
+name = "stream-api"

@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://h5-api.aoneroom.com/wefeed-h5api-bff/home",
+    "method": "GET",
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "authorization": "",
+      "referer": "https://movies.123movies.hk/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-client-info": "{\"timezone\":\"Africa/Nairobi\"}",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json",
+      "x-client-token": "1774184046,87c834283840135aeab553fc2c45ec3a",
+      "x-request-lang": "en"
+    },
+    "postData": null
+  },
+  {
+    "url": "https://h5-api.aoneroom.com/wefeed-h5api-bff/subject/trending?page=1&perPage=18",
+    "method": "GET",
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjMyNjkyNjYwMTEwMzU0MjMzNzYsImF0cCI6MywiZXh0IjoiMTc3NDE4NDA0NiIsImV4cCI6MTc4MTk2MDA0NiwiaWF0IjoxNzc0MTgzNzQ2fQ.Zm0PJfGVaE6daDdDM3jCl84rqZQ7ceL-eCHGr9CDyeI",
+      "referer": "https://movies.123movies.hk/",
+      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"HeadlessChrome\";v=\"145\", \"Chromium\";v=\"145\"",
+      "sec-ch-ua-mobile": "?0",
+      "x-client-info": "{\"timezone\":\"Africa/Nairobi\"}",
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "accept": "application/json",
+      "content-type": "application/json",
+      "x-request-lang": "en"
+    },
+    "postData": null
+  }
+]

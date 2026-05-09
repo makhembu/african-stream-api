@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Queen Sono S1E1",
+    "data": {
+      "code": 0,
+      "message": "ok",
+      "data": {
+        "streams": [],
+        "freeNum": 6,
+        "limited": false,
+        "limitedCode": "",
+        "dash": [],
+        "hls": [],
+        "hasResource": false
+      }
+    }
+  }
+]
